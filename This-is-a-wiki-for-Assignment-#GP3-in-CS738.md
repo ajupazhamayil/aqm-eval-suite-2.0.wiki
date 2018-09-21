@@ -6,3 +6,7 @@ Welcome to the aqm-eval-suite-2.0 wiki!
 * Installed git in our Ubuntu machine
 * Forked AQM Evaluation Suite from https://github.com/aqm-eval-suite/ns-3-dev-git
 * Reading the RFC 7928
+
+### Week 2(September 16 to 22, 2018)
+* Reading RFC 7928 and documentation of aqm-eval-suite.
+* Understanding git commands. 
