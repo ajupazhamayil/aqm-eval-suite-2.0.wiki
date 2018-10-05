@@ -10,3 +10,8 @@ Welcome to the aqm-eval-suite-2.0 wiki!
 ### Week 2(September 16 to 22, 2018)
 * Reading RFC 7928 and documentation of aqm-eval-suite.
 * Understanding git commands. 
+
+### Week 4(September 30 to October 06, 2018)-
+* Completed reading RFC 7928 and Documentation.
+* Reading WNS3 2017 paper.
+* Understanding aqm-eval-suite source code.
