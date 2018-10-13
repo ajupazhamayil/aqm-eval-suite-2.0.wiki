@@ -15,3 +15,8 @@ Welcome to the aqm-eval-suite-2.0 wiki!
 * Completed reading RFC 7928 and Documentation.
 * Reading WNS3 2017 paper.
 * Understanding aqm-eval-suite source code.
+
+### Week 5(October 07 to October 13, 2018)-
+* Acquired knowledge about the Design and Overview of the code.
+* Started Designing phase(DP1): Discussing the required extensions and designing where and how it should be 
+  implemented.
