@@ -20,3 +20,7 @@ Welcome to the aqm-eval-suite-2.0 wiki!
 * Acquired knowledge about the Design and Overview of the code.
 * Started Designing phase(DP1): Discussing the required extensions and designing where and how it should be 
   implemented.
+
+### Week 6(September 14 to October 20, 2018)-
+* Implementing RTT fairness with ECN.
+
