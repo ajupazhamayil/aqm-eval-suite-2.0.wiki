@@ -28,5 +28,5 @@ Welcome to the aqm-eval-suite-2.0 wiki!
 * Completed implementation of RTT fairness.
 * Testing has started
 
-### Week 8(September 28 to October 27, 2018)-
+### Week 8(October 28 to November 3, 2018)-
 * Stuck at a problem and scheduling a meeting with mentor.
