@@ -30,3 +30,6 @@ Welcome to the aqm-eval-suite-2.0 wiki!
 
 ### Week 8(October 28 to November 3, 2018)-
 * Stuck at a problem and scheduling a meeting with mentor.
+
+### week 9(Novemeber 4 to November 10, 2018)-
+* Code Cleaned up.
